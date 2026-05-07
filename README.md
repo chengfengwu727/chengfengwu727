@@ -6,6 +6,6 @@ Though I only have one year of coding experience, I look forward to learn more i
 
 ### My Skills in programming
 #### Front_End
-<img src="./images/icon.png" alt="Icon" width="50" height="50">
+<img src="./Python_Icon.jpeg" alt="Icon" width="50" height="50">
 #### Back_End
 
